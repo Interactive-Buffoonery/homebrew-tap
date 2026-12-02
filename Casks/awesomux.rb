@@ -1,6 +1,6 @@
 cask "awesomux" do
-  version "0.29.0"
-  sha256 "f45f11635ba46f4245bc881d8c1c4c067ae1b4f94fedf20cfd1b6747093c338f"
+  version "0.29.1"
+  sha256 "00dd94bdbfdd60d5a09c1a6a1d368e08579096bd473202d2a7b0cf59399547ce"
 
   url "https://github.com/Interactive-Buffoonery/awesomux/releases/download/v#{version}/awesoMux-#{version}.dmg"
   name "awesoMux"
